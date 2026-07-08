@@ -1,0 +1,8 @@
+{
+  "name": "Quant-Dashboard",
+  "version": "1.0.0",
+  "description": "Private Market Microstructure Dashboard",
+  "scripts": {
+    "start": "npx concurrently -c \"cyan.bold,green.bold\" -n \"BACKEND,FRONTEND\" \"cd backend && uvicorn main:app --reload\" \"cd frontend && npm run dev\""
+  }
+}
